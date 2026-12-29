@@ -1,10 +1,16 @@
 # atlas-107-glottis-tts
 
-Formant speech synthesizer built in Rust (dual Apache-2.0/MIT)
+**Formant speech** · Shape speech sounds with voiced and noisy excitation.
+
+![Atlas 107 Formant speech CLAP editor with Vowel, Fricative, Syllables and Flutter controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [rommix0/glottis-tts](https://github.com/rommix0/glottis-tts) (Apache-2.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Formant speech synthesizer built in Rust (dual Apache-2.0/MIT)
 
 ## Download (Linux & macOS CLAP)
 
