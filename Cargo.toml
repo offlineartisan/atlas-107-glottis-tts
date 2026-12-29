@@ -1,6 +1,6 @@
 [package]
 name = "atlas-107-glottis-tts"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Formant speech synthesizer built in Rust (dual Apache-2.0/MIT)"
